@@ -14,10 +14,7 @@ from ..exceptions import ModbusIOException
 from ..logging import Log
 from ..pdu import (
     ModbusPdu,
-    PDUclearCounters,
     PDUexception,
-    PDUgetCommEventCounter,
-    PDUrestartCommunicationsOption,
 )
 from ..pdu.device import RemoteSendEvent
 from ..transaction.transaction import TransactionManager
